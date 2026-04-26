@@ -1,4 +1,5 @@
 import { Check } from "lucide-react";
+import { Reveal } from "@/components/ui/Reveal";
 import { serviceAreas } from "@/lib/content";
 
 export function ServiceArea() {
@@ -8,7 +9,7 @@ export function ServiceArea() {
       className="border-t border-[var(--color-border-subtle)] py-24 sm:py-32"
     >
       <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
-        <div>
+        <Reveal>
           <p className="text-xs font-bold uppercase tracking-[0.3em] text-[var(--color-accent)]">
             Service Area
           </p>
@@ -20,9 +21,9 @@ export function ServiceArea() {
             you call home. If you don&apos;t see yours listed, give us a call —
             we probably still serve you.
           </p>
-        </div>
+        </Reveal>
 
-        <div>
+        <Reveal delay={0.1}>
           <ul className="grid grid-cols-2 gap-x-6 gap-y-3">
             {serviceAreas.map((area) => (
               <li
@@ -41,7 +42,7 @@ export function ServiceArea() {
               ...and surrounding areas
             </li>
           </ul>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { JsonLd } from "@/components/site/JsonLd";
 import "./globals.css";
 
 const geist = Geist({
@@ -43,6 +44,7 @@ export default function RootLayout({
       <body
         className={`${geist.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} antialiased`}
       >
+        <JsonLd />
         {children}
       </body>
     </html>

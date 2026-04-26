@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { Reveal } from "@/components/ui/Reveal";
 import { faqs } from "@/lib/content";
 import { cn } from "@/lib/cn";
 
@@ -16,10 +17,12 @@ export function Faq() {
       className="border-t border-[var(--color-border-subtle)] py-24 sm:py-32"
     >
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading
-          eyebrow="Frequently Asked Questions"
-          title="We answer your HVAC FAQs."
-        />
+        <Reveal>
+          <SectionHeading
+            eyebrow="Frequently Asked Questions"
+            title="We answer your HVAC FAQs."
+          />
+        </Reveal>
         <ul className="mt-16 divide-y divide-[var(--color-border-subtle)] border-y border-[var(--color-border-subtle)]">
           {faqs.map((faq, i) => {
             const isOpen = openIndex === i;
